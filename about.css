@@ -1,0 +1,200 @@
+
+/* Reuses the existing XLR8 FST sponsorship-page design. */
+
+@import url("./sponsorship.css");
+
+/* About-page-specific adjustments */
+
+.about-cover {
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.35)),
+        url("./car.jpg") center/cover no-repeat;
+}
+.logo img {
+    height: 55px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
+.logo img {
+    display: block;
+    width: 180px;
+    height: 60px;
+    object-fit: contain;
+}
+/* OFFICIAL XLR8 FST LOGO */
+
+.nav .logo img {
+    width: 340px;
+    height: 85px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    mix-blend-mode: screen;
+}
+
+.nav .logo {
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 600px) {
+    .nav .logo img {
+        width: 260px;
+        height: 70px;
+    }
+}
+.team-photo-wrap {
+    width: 85%;
+    max-width: 950px;
+    margin: 35px auto;
+    overflow: hidden;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.team-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.logo-card {
+    width: 120px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.logo-card img {
+    max-width: 100%;
+    max-height: 65px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+/* Control the size of all three logos */
+img[src*="xlr8-logo"],
+img[src*="tkm-logo"],
+img[src*="sae-logo"] {
+    width: 125px !important;
+    height: 100px !important;
+    max-width: 125px !important;
+    object-fit: contain !important;
+    display: block;
+}
+.car-photo-wrap {
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.car-photo {
+    display: block;
+    width: 100%;
+    height: 700px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+/* Competition and event photo gallery */
+
+.event-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 40px 0;
+}
+
+.event-photo {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #111;
+    border: 1px solid #292929;
+}
+
+.event-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.event-photo:hover img {
+    transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+    .event-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .event-photo {
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .event-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+/* Competition photo gallery */
+/* Landscape photo gallery */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.photo-gallery img {
+    width: 100%;
+    height: 280px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 12px;
+}
+/* Click-to-enlarge image preview */
+.image-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.image-lightbox.active {
+    display: flex;
+}
+
+.image-lightbox img {
+    max-width: 95%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
